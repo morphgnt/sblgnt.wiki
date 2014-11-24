@@ -1,5 +1,3 @@
-# Proposal for a New Tagging Scheme
-
 Many of these are changes I've wanted to make for a long time, others are more recent ideas.
 
 The current form of this proposal came out of discussions with Mike Aubrey at SBL 2014 but should not necessarily be taken an an endorsement by him.
