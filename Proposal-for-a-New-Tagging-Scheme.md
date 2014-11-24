@@ -15,7 +15,7 @@ I will make these changes fairly quickly on a branch (although not all at once) 
 
 1. Distinguish proper nouns from common ones, based on their capitalization properties (and likely use the part-of-speech field for this; e.g. `NP` vs `N-`).
 2. Distinguish finite verbs from infinitives and participles without abusing the mood field for this purpose (and likely use the part-of-speech field for this, per meta-proposal 2; e.g. `VF` vs `VI` vs `VP`).
-3. Treat neuter nouns as being underspecified in the nominative/accusative case and use a new case "core" (possibly `C`) for this.
+3. Treat neuter nouns as being underspecified in the nominative/accusative case and use a new case value "core" (possibly `C`) for this.
 4. Treat genitive plurals as unmarked for gender. (_OPEN QUESTION_: just use `-` for this or something new like `U`?)
 5. Introduce a value for gender of "non-neuter" to cover cases where the word is underspecified for masculine vs feminine. (_OPEN QUESTIONS_: which letter to use for this? What about cases that are underspecified for masculine vs neuter?)
 6. Treat adjective degree as derivational rather than inflectional (i.e. treat them as separate lexemes and indicate  degree in the lexicon not in the morphological analysis). (_OPEN QUESTION_: should I use a different part-of-speech for this, effectively moving degree to the second character in the part-of-speech field?)
