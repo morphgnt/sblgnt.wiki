@@ -18,8 +18,19 @@ I will make these changes fairly quickly on a branch (although not all at once) 
 3. Treat neuter nouns as being underspecified in the nominative/accusative case and use a new case value "core" (possibly `C`) for this.
 4. Treat genitive plurals as unmarked for gender. (_OPEN QUESTION_: just use `-` for this or something new like `U`?)
 5. Introduce a value for gender of "non-neuter" to cover cases where the word is underspecified for masculine vs feminine. (_OPEN QUESTIONS_: which letter to use for this? What about cases that are underspecified for masculine vs neuter?)
-6. Treat adjective degree as derivational rather than inflectional (i.e. treat them as separate lexemes and indicate  degree in the lexicon not in the morphological analysis). (_OPEN QUESTION_: should I use a different part-of-speech for this, effectively moving degree to the second character in the part-of-speech field?)
+6. Treat adjective degree as derivational rather than inflectional (i.e. treat them as separate lexemes and indicate  degree in the lexicon not in the morphological analysis). (_OPEN QUESTION_: should I use a different part-of-speech for this, effectively moving degree to the second character in the part-of-speech field, e.g. `A-`, `AC`, `AS`?)
 7. (Really just follows on from 2) Only allow the values `D`, `I`, `S`, `O` for mood.
 8. Only use active and middle `A` and `M` values for voice (treating passive as requiring semantic analysis) and not treating θη as *formally* indicating passive.
 9. Separate aspect and tense into two fields, aspect taking on values for perfective, imperfective and resultative/completive, and tense taking on values for past and non-past. (_OPEN QUESTION_: letters to use for this).
 10. _OPEN QUESTION_: rethinking pronouns.
+
+## Open Questions
+
+Repeated from above for convenience.
+
+1. should unmarked gender use `-` or something new like `U`?
+2. which letter to use for "non-neuter"?
+3. should there also be a case value of "non-feminine" for cases that are ambiguously masculine/neuter?
+4. should adjective degree be marked as a sub-type of part-of-speech (e.g. `A-`, `AC`, `AS`)?
+5. which letters should be used for aspects and tenses?
+6. how should we do pronouns?
