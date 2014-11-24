@@ -6,7 +6,7 @@ I will make these changes fairly quickly on a branch (although not all at once) 
 
 ## Meta-Proposals
 
-1. This should be a morphological analysis and not a syntactic or semantic one. Put another way, it should be formal, not functional, and based on the surface form in isolation (other than basic disamiguation). In fact, one of the goals is that scheme be easy to produce automated analyses with for subsequent further (functional) analysis by humans. Not that I'm not against things like semantically passive verbs being indicated in MorphGNT, just not via this set of fields.
+1. This should be a morphological analysis and not a syntactic or semantic one. Put another way, it should be formal, not functional, and based on the surface form in isolation (other than basic disambiguation). In fact, one of the goals is that scheme be easy to produce automated analyses with for subsequent further (functional) analysis by humans. Not that I'm not against things like semantically passive verbs being indicated in MorphGNT, just not via this set of fields.
 2. Whether a particular parse field is allowed should only be licensed by the part-of-speech tag, not the value of another parse field.
 3. The details below only include changes to the existing data, not new information I am working on such as inflectional classes (which will either live in a separate lexicon or as a new field)
 4. Producing alternative forms of the data, for example in JSON or XML is outside the scope of this proposal.
