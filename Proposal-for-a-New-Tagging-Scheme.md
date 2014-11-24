@@ -21,5 +21,5 @@ I will make these changes fairly quickly on a branch (although not all at once) 
 6. Treat adjective degree as derivational rather than inflectional (i.e. treat them as separate lexemes and indicate  degree in the lexicon not in the morphological analysis). (_OPEN QUESTION_: should I use a different part-of-speech for this, effectively moving degree to the second character in the part-of-speech field?)
 7. (Really just follows on from 2) Only allow the values `D`, `I`, `S`, `O` for mood.
 8. Only use active and middle `A` and `M` values for voice (treating passive as requiring semantic analysis) and not treating θη as *formally* indicating passive.
-9. Separate aspect and tense into two fields, aspect taking on values for perfective, imperfective and resultative/completive  and tense taking on values for past and non-past. (_OPEN QUESTION_: letters to use for this).
+9. Separate aspect and tense into two fields, aspect taking on values for perfective, imperfective and resultative/completive, and tense taking on values for past and non-past. (_OPEN QUESTION_: letters to use for this).
 10. _OPEN QUESTION_: rethinking pronouns.
