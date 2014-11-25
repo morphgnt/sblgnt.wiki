@@ -33,5 +33,5 @@ Repeated from above for convenience.
 3. should there also be a case value of "non-feminine" for cases that are ambiguously masculine/neuter?
 4. should adjective degree be marked as a sub-type of part-of-speech (e.g. `A-`, `AC`, `AS`)?
 5. which letters should be used for aspects and tenses?
-<s>6. how do we indicate the future infinitive?</s> have a `future` tense
+6. <s>how do we indicate the future infinitive?</s> have a `future` tense
 7. how should we do pronouns?
