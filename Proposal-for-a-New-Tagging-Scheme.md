@@ -17,12 +17,13 @@ I will make these changes fairly quickly on a branch (although not all at once) 
 2. Distinguish finite verbs from infinitives and participles without abusing the mood field for this purpose (and likely use the part-of-speech field for this, per meta-proposal 2; e.g. `VF` vs `VI` vs `VP`).
 3. Treat neuter nouns as being underspecified in the nominative/accusative case and use a new case value "core" (possibly `C`) for this.
 4. Treat genitive plurals as unmarked for gender. (_OPEN QUESTION_: just use `-` for this or something new like `U`?)
-5. Introduce a value for gender of "non-neuter" to cover cases where the word is underspecified for masculine vs feminine. (_OPEN QUESTIONS_: which letter to use for this? What about cases that are underspecified for masculine vs neuter?)
+5. Introduce a value for gender of "non-neuter" to cover cases where the word is underspecified for masculine vs feminine. (_OPEN QUESTIONS_: which letter to use for this? Something like `A` for animate? What about cases that are underspecified for masculine vs neuter?)
 6. Treat adjective degree as derivational rather than inflectional (i.e. treat them as separate lexemes and indicate  degree in the lexicon not in the morphological analysis). (_OPEN QUESTION_: should I use a different part-of-speech for this, effectively moving degree to the second character in the part-of-speech field, e.g. `A-`, `AC`, `AS`?)
 7. (Really just follows on from 2) Only allow the values `D`, `I`, `S`, `O` for mood.
 8. Only use active and middle `A` and `M` values for voice (treating passive as requiring semantic analysis) and not treating θη as *formally* indicating passive. **UPDATE**: I might start with the less controversial: `P` is only used in future and aorist and present, imperfect, perfect and pluperfect always use `M` where there's currently a `P`.
 9. Separate aspect and tense into two fields, aspect taking on values for perfective, imperfective and resultative/completive, and tense taking on values for past, non-past and future. (_OPEN QUESTIONS_: letters to use for this?)
 10. _OPEN QUESTION_: rethinking pronouns.
+11. only mark vocative where the form is distinct from nominative otherwise just mark as nominative.
 
 ## Open Questions
 
