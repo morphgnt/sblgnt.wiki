@@ -34,6 +34,9 @@ I include here things that involve ambiguity between two properties (but still f
 
 ## Raw List from MorphGNT/SBLGNT
 
+We should remove them from here as come to be described above
+
+```
   99 ['N- ----ASN-', 'N- ----NSN-']
   50 ['N- ----APN-', 'N- ----NPN-']
   37 ['V- 2PAD-P--', 'V- 2PAI-P--']
@@ -316,3 +319,4 @@ I include here things that involve ambiguity between two properties (but still f
    1 ['A- ----APF-', 'A- ----APM-', 'A- ----APN-', 'A- ----DPF-', 'A- ----DPM-', 'A- ----GPF-', 'A- ----GPM-', 'A- ----GPN-', 'A- ----NPF-', 'A- ----NPM-']
    1 ['A- ----APF-', 'A- ----APM-', 'A- ----APN-', 'A- ----DPF-', 'A- ----DPM-', 'A- ----GPF-', 'A- ----GPM-', 'A- ----GPN-', 'A- ----NPF-', 'A- ----NPM-', 'A- ----NPN-']
    1 1007
+```
