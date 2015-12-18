@@ -30,7 +30,18 @@ I include here things that involve ambiguity between two properties (but still f
 * neuter adjectives functioning as nouns
 * verbs fossilised as particles
 
+## Indeclinable Part-of-Speech Classification
 
+These go away with a morphological part-of-speech system
+
+* adverb vs preposition [23]
+* conjunction vs adverb [15]
+* adverb vs particle [4]
+* conjunction vs particle [4]
+* conjunction vs preposition [4]
+* interjection vs particle [3]
+* conjunction vs adverb vs particle [3]
+* conjunction vs adverb vs preposition [1]
 
 ## Raw List from MorphGNT/SBLGNT
 
@@ -44,13 +55,11 @@ We should remove them from here as come to be described above
   32 ['A- ----APN-', 'A- ----NPN-']
   30 ['N- ----APF-', 'N- ----GSF-']
   27 ['A- ----ASM-', 'A- ----ASN-', 'A- ----NSN-']
-  23 ['D- --------', 'P- --------']
   22 ['A- ----DSM-', 'A- ----DSN-']
   20 ['N- ----ASM-', 'N- ----NSM-']
   18 ['V- 1AAI-S--', 'V- 3AAI-P--']
   18 ['V- -PAPDPM-', 'V- 3PAI-P--']
   15 ['N- ----ASM-', 'N- ----GSM-', 'N- ----NSM-']
-  15 ['C- --------', 'D- --------']
   15 ['A- ----GSM-', 'A- ----GSN-']
   14 ['V- 1AAS-S--', 'V- 1FAI-S--']
   13 ['V- 1PAI-S--', 'V- 1PAS-S--']
@@ -78,9 +87,6 @@ We should remove them from here as come to be described above
    4 ['V- 3PAI-S--', 'V- 3PAS-S--']
    4 ['N- ----NSF-', 'N- ----NSM-']
    4 ['N- ----ASF-', 'N- ----GSF-']
-   4 ['D- --------', 'X- --------']
-   4 ['C- --------', 'X- --------']
-   4 ['C- --------', 'P- --------']
    4 ['A- ----NPF-', 'A- ----NPM-']
    4 ['A- ----GPF-', 'A- ----GPM-']
    4 ['A- ----GPF-', 'A- ----GPM-', 'A- ----GPN-']
@@ -100,8 +106,6 @@ We should remove them from here as come to be described above
    3 ['N- ----ASM-', 'N- ----DSM-', 'N- ----GSM-', 'N- ----NSM-', 'N- ----VSM-']
    3 ['N- ----ASF-', 'N- ----ASM-']
    3 ['N- ----APN-', 'N- ----NPN-', 'N- ----VPN-']
-   3 ['I- --------', 'X- --------']
-   3 ['C- --------', 'D- --------', 'X- --------']
    3 ['A- ----APN-', 'A- ----NSF-']
    3 ['A- ----APF-', 'A- ----GSF-']
    2 ['V- 3PAI-P--', 'V- 3PAS-P--']
@@ -245,7 +249,6 @@ We should remove them from here as come to be described above
    1 ['D- --------', 'N- ----ASN-']
    1 ['D- --------', 'N- ----ASF-']
    1 ['C- --------', 'D- --------', 'RR ----GSM-', 'RR ----GSN-']
-   1 ['C- --------', 'D- --------', 'P- --------']
    1 ['A- ----NSM-', 'RP ----NSM-']
    1 ['A- ----NSM-', 'A- ----VSM-']
    1 ['A- ----NSM-', 'A- ----NSMC']
@@ -318,5 +321,4 @@ We should remove them from here as come to be described above
    1 ['A- ----APF-', 'A- ----APM-', 'A- ----APN-', 'A- ----DPF-', 'A- ----GPF-', 'A- ----GPM-', 'A- ----NPF-', 'A- ----NPM-', 'A- ----NPN-']
    1 ['A- ----APF-', 'A- ----APM-', 'A- ----APN-', 'A- ----DPF-', 'A- ----DPM-', 'A- ----GPF-', 'A- ----GPM-', 'A- ----GPN-', 'A- ----NPF-', 'A- ----NPM-']
    1 ['A- ----APF-', 'A- ----APM-', 'A- ----APN-', 'A- ----DPF-', 'A- ----DPM-', 'A- ----GPF-', 'A- ----GPM-', 'A- ----GPN-', 'A- ----NPF-', 'A- ----NPM-', 'A- ----NPN-']
-   1 1007
 ```
