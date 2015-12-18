@@ -10,7 +10,7 @@ Examples are:
 
 * nominative vs accusative neuter [99+50+33+32]
 * the gender of genitive plurals
-* animate vs inanimate in two-termination adjectives
+* masculine vs feminine in two-termination adjectives
 * feminine vs non-feminine in non-nominative and non-accusative-plural three-termination adjectives
 
 ## Extended Syncretism
