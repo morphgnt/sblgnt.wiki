@@ -29,22 +29,10 @@ I will make these changes on a branch (although not all at once) so people can s
 
 Repeated from above for convenience.
 
-1. should unmarked gender use `-` or something new like `U`? UPDATE: Now see below.
-2. which letter to use for "non-neuter"? Something like `A` for animate? UPDATE: Now see below.
-3. should there also be a case value of "non-feminine" for cases that are ambiguously masculine/neuter? UPDATE: Now see below.
+1. should unmarked gender use `-` or something new like `U`? UPDATE: Now see [[Proposal for Gender Tagging]].
+2. which letter to use for "non-neuter"? Something like `A` for animate? UPDATE: Now see [[Proposal for Gender Tagging]].
+3. should there also be a case value of "non-feminine" for cases that are ambiguously masculine/neuter? UPDATE: Now see [[Proposal for Gender Tagging]].
 4. should adjective degree be marked as a sub-type of part-of-speech (e.g. `A-`, `AC`, `AS`)?
 5. which letters should be used for aspects and tenses?
 6. <s>how do we indicate the future infinitive?</s> have a `future` tense
 7. how should we do pronouns?
-
-## Proposal for Gender Tagging (2017-02-21)
-
-* `M` means unambiguously masculine
-* `F` means unambiguously feminine
-* `N` means unambigouusly neuter
-* `X` means underspecified for general (i.e. `M`, `F`, or `N`; so all genitive plurals would become `GPX`)
-* `Y` means non-feminine (i.e. `M` or `N`)
-* `Z` means non-neuter (i.e. `M` or `F`; animate)
-
-I do not believe there is any case where "`F` or `N`" contrasts with `M`.
-
