@@ -1,13 +1,13 @@
 Many of these are changes I've wanted to make for a long time, others are more recent ideas.
 
-The current form of this proposal came out of discussions with Mike Aubrey at SBL 2014 but should not necessarily be taken an an endorsement by him.
+The beginnings of this proposal came out of discussions with Mike Aubrey at SBL 2014 but should not necessarily be taken an an endorsement by him.
 
-I will make these changes fairly quickly on a branch (although not all at once) so people can see the result but I am still keen for discussion and feedback.
+I will make these changes on a branch (although not all at once) so people can see the result but I am still keen for discussion and feedback.
 
 ## Meta-Proposals
 
-1. This should be a morphological analysis and not a syntactic or semantic one. Put another way, it should be formal, not functional, and based on the surface form in isolation (other than basic disambiguation). In fact, one of the goals is that the scheme be easy to produce automated analyses with for subsequent further (functional) analysis by humans. Note that I'm not against things like semantically passive verbs being indicated in MorphGNT, just against it being via this set of fields.
-2. Whether a particular parse field is allowed should only be licensed by the part-of-speech tag, not the value of another parse field.
+1. This should be a morphological analysis and not a syntactic or semantic one. Put another way, it should be formal, not functional, and based on the surface form in isolation (other than basic disambiguation). In fact, one of the goals is that the scheme be easy to produce automated analyses with for subsequent further (functional) analysis by humans. Note that I'm not against things like semantically passive verbs being indicated in MorphGNT, just against it being via *this* set of fields.
+2. Whether a particular parse field is allowed should, wherever possible, be licensed by the part-of-speech tag, not the value of another parse field.
 3. The details below only include changes to the existing data, not new information I am working on such as inflectional classes (which will either live in a separate lexicon or as a new field)
 4. Producing alternative forms of the data, for example in JSON or XML is outside the scope of this proposal.
 
@@ -29,10 +29,22 @@ I will make these changes fairly quickly on a branch (although not all at once) 
 
 Repeated from above for convenience.
 
-1. should unmarked gender use `-` or something new like `U`?
-2. which letter to use for "non-neuter"? Something like `A` for animate?
-3. should there also be a case value of "non-feminine" for cases that are ambiguously masculine/neuter?
+1. should unmarked gender use `-` or something new like `U`? UPDATE: Now see below.
+2. which letter to use for "non-neuter"? Something like `A` for animate? UPDATE: Now see below.
+3. should there also be a case value of "non-feminine" for cases that are ambiguously masculine/neuter? UPDATE: Now see below.
 4. should adjective degree be marked as a sub-type of part-of-speech (e.g. `A-`, `AC`, `AS`)?
 5. which letters should be used for aspects and tenses?
 6. <s>how do we indicate the future infinitive?</s> have a `future` tense
 7. how should we do pronouns?
+
+## Proposal for Gender Tagging (2017-02-21)
+
+* `M` means unambiguously masculine
+* `F` means unambiguously feminine
+* `N` means unambigouusly neuter
+* `X` means underspecified for general (i.e. `M`, `F`, or `N`; so all genitive plurals would become `GPX`)
+* `Y` means non-feminine (i.e. `M` or `N`)
+* `Z` means non-neuter (i.e. `M` or `F`; animate)
+
+I do not believe there is any case where "`F` or `N`" contrasts with `M`.
+
