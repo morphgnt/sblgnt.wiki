@@ -13,6 +13,8 @@ Examples are:
 * masculine vs feminine in two-termination adjectives
 * feminine vs non-feminine in non-nominative and non-accusative-plural three-termination adjectives
 
+For last three, now see [[Proposal for Gender Tagging]].
+
 ## Extended Syncretism
 
 I include here things that involve ambiguity between two properties (but still fixed pairs of possibilities)
