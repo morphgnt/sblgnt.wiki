@@ -1,1 +1,1 @@
-* [Proposal for a New Tagging Scheme](https://github.com/morphgnt/sblgnt/wiki/Proposal-for-a-New-Tagging-Scheme)
+* [[Proposal for a New Tagging Scheme]]
