@@ -13,7 +13,9 @@ Examples are:
 * masculine vs feminine in two-termination adjectives
 * feminine vs non-feminine in non-nominative and non-accusative-plural three-termination adjectives
 
-For last three, now see [[Proposal for Gender Tagging]].
+For the first one, I'm leaning towards just using `C`.
+
+For the others, now see [[Proposal for Gender Tagging]].
 
 ## Extended Syncretism
 
