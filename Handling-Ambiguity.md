@@ -42,7 +42,7 @@ These go away if we just mark these indeclinable.
 
 ## Indeclinable Part-of-Speech Classification
 
-These go away with a morphological part-of-speech system
+These go away with a [morphological part-of-speech system](http://jktauber.com/2015/11/05/morphological-parts-speech-greek/).
 
 * adverb vs preposition [23]
 * conjunction vs adverb [15]
