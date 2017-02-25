@@ -13,7 +13,7 @@ Examples are:
 * masculine vs feminine in two-termination adjectives
 * feminine vs non-feminine in non-nominative and non-accusative-plural three-termination adjectives
 
-For the first one, I'm leaning towards just using `C`.
+For the first one, I'm leaning towards just using `C` for the case.
 
 For the others, now see [[Proposal for Gender Tagging]].
 
