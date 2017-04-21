@@ -1,7 +1,7 @@
 * `M` means unambiguously masculine
 * `F` means unambiguously feminine
 * `N` means unambigouusly neuter
-* `X` means underspecified for general (i.e. `M`, `F`, or `N`; so all genitive plurals would become `GPX`)
+* `X` means underspecified for gender (i.e. `M`, `F`, or `N`; so all genitive plurals would become `GPX`, except perhaps in some participles)
 * `Y` means non-feminine (i.e. `M` or `N`)
 * `Z` means non-neuter (i.e. `M` or `F`; animate)
 
