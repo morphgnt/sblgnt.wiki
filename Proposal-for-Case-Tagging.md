@@ -6,6 +6,6 @@
 * `D` means unambiguously dative
 
 
-* do we need something for syncretism between dative and genitive?
+Do we need something for syncretism between dative and genitive?
 
 
