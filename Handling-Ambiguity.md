@@ -24,15 +24,19 @@ I include here things that involve ambiguity between two properties (but still f
 * 1st person singular vs 3rd person plural
 * 1st declension genitive singular vs accusative plural [30+3]
 
+Related to this is the "double" syncretism between accusative singular masculine and neuter on the one hand and nominative and accusative singular neuter on the other hand. If we model the latter as `CSN` then we've lost the former (which, if by itself could be modelled as `ASY`). So, in a sense `CSN` and `ASY` are syncretic (but also share an overlapping cell).
+
 ## Non-Examples
 
 * middle vs passive (this shouldn't be modelled as ambiguity; we should just model the form not the semantics)
 
 ## Cross-Overs
 
-* neuter adjectives functioning as adverbs
 * neuter adjectives functioning as nouns
+* neuter adjectives functioning as adverbs
 * verbs fossilised as particles
+
+The main issue with the second and third is, even if we eliminate part-of-speech, do we tag the inflectional properties or not?
 
 ## Indeclinables
 
