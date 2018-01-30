@@ -1,4 +1,4 @@
-**NOTE**: I'm punting a lot of this (especially anything related to part-of-speech or to aspect/tense). For the stuff that I'm actively considering, see [[Handling Ambiguity]].
+**NOTE**: I'm punting some of this (e.g. anything related to part-of-speech or to aspect/tense). For the stuff that I'm actively considering, see [[Handling Ambiguity]].
 
 ---
 
