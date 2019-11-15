@@ -5,9 +5,8 @@
 * `G` means unambiguously genitive
 * `D` means unambiguously dative
 
-
 Do we need something for syncretism between dative and genitive?
 
-*UPDATE*: In IE studies, NAV are sometimes called STRONG cases and GD WEAK. I'm wondering if `C` should be changed to `S` and we use `W` for the dative-genitive syncretism.
+*UPDATE*: In IE studies, `NAV` are sometimes called **strong** cases and `GD` **weak**. I'm wondering if `C` should be changed to `S` and we use `W` for the dative-genitive syncretism.
 
 
